@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Georgia', serif;
+}
+
+.glass {
+  background: rgba(20, 20, 22, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.active-glow {
+  box-shadow: 0 0 20px rgba(180, 160, 120, 0.15);
+  border-color: rgba(180, 160, 120, 0.4);
+}
